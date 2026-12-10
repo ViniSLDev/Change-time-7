@@ -4,8 +4,8 @@ const personagem = document.querySelector(".personagem")
 const musica = document.querySelector(".musica");
 const botao = document.querySelector(".botaomusica");
 
-function avatar(namepersonagem,imagempersonagem) {
-     
+function avatar(namepersonagem, imagempersonagem) {
+
     nome.src = namepersonagem
     personagem.src = imagempersonagem
 }
@@ -23,7 +23,15 @@ function botaomusica() {
 }
 
 function lerfoto(foto) {
- nome.src = "Img/nomes/voce.png";
+    const arquivo = foto.files[0];
+    if (!arquivo) {
+        return;
+    }
+    
+    const imgvoce = URL.createObjectURL(arquivo);
+    
+    personagem.src = imgvoce;
+    nome.src = "Img/nomes/voce.png";
 }
 
 botao.addEventListener("click", botaomusica)
