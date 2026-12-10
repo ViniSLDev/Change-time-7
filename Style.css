@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Permanent Marker", "cursive", system-ui;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background-image: url(Img/fundo2.png);
+    background-size: cover;
+    background-position: center;
+}
+
+h1 {
+    color: #000000;
+    font-size: 40px;
+    position: absolute;
+    left: 400px;
+    top: 10px;
+    z-index: 1;
+}
+
+.nome {
+    position: absolute;
+    top: 447px;
+    left: 200px;
+    z-index: 1;
+}
+
+.personagem {
+    position: absolute;
+    bottom: 80px;
+    left: 16%;
+}
+
+.sun {
+    position: absolute;
+    left: 81%;
+    top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+}
+
+.descricao {
+    position: absolute;
+    left: 76%;
+    top: 350px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffd700;
+}
+
+.meucontato {
+    position: absolute;
+    left: 80%;
+    bottom: 100px;
+    text-align: center;
+    font-family: "arial", system-ui;
+    color: #ffd700;
+    background-color: #00000077;
+    width: 200px;
+}
+
+.botoes {
+    position: absolute;
+    left: 83%;
+    top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.botaomusica {
+    position: absolute;
+    left: 82%;
+    bottom: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.voce {
+    background-color: ghostwhite;
+    border-radius: 10%;
+    padding-inline: 10px;
+
+}

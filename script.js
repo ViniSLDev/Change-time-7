@@ -1,0 +1,61 @@
+const nome = document.querySelector(".nome")
+const personagem = document.querySelector(".personagem")
+
+const musica = document.querySelector(".musica");
+const botao = document.querySelector(".botaomusica");
+
+function avatar(namepersonagem,imagempersonagem) {
+     
+    nome.src = namepersonagem
+    personagem.src = imagempersonagem
+}
+
+function botaomusica() {
+
+    if (musica.paused) {
+        musica.play();
+        botao.textContent = "🔈 Pausar Música";
+    } else {
+        musica.pause();
+        botao.textContent = "🔊 Tocar Música";
+    }
+
+}
+
+function lerfoto(foto) {
+ nome.src = "Img/nomes/voce.png";
+}
+
+botao.addEventListener("click", botaomusica)
+
+/*
+
+-const: cria uma variável cujo valor não pode ser reatribuído.
+-document.querySelector(): procura um elemento dentro do HTML.
+-#musica: procura um elemento que tenha o ID musica.
+-#botaoMusica: procura um elemento que tenha o ID botaoMusica.
+- botaomusica(): representa o botão selecionado anteriormente.
+- addEventListener: fica esperando um evento acontecer.
+- "click": significa que o evento será um clique.
+- () =>: representa uma função que será executada quando o botão for clicado.
+-Em outras palavras:
+Quando alguém clicar no botão, execute o código que está dentro dele.
+
+*/
+
+
+
+/*
+        Resumo dos comandos
+ Código      	            Significado
+-const	                    Cria uma variável constante
+-document.querySelector()	Seleciona um elemento HTML
+-addEventListener()        	Detecta eventos
+-"click"	                Detecta um clique
+-if	                        Cria uma condição
+-else                     	Executa outra possibilidade
+-.paused                 	Verifica se o áudio está pausado
+-.play()	                Toca a música
+-.pause()	                Pausa a música
+-.textContent	            Altera o texto de um elemento
+*/
