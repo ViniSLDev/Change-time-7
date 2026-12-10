@@ -24,44 +24,49 @@
 
 <body>
 
-    <h1>BEM-VINDO(A) A KONOHA!</h1>
+    <div class="layout">
+
+        <h1>BEM-VINDO(A) A KONOHA!</h1>
 
 
-    <img class="personagem" src="Img/Naruto em Pose Ninja Dinâmica.png" width="350" height="490" alt="Personagem selecionado do anime naruto">
+        <img class="personagem" src="Img/Naruto em Pose Ninja Dinâmica.png" width="440" height="630"
+            alt="Personagem selecionado do anime naruto">
 
 
-    <img class="nome" src="Img/nomes/naruto.png" width="400" height="200" alt="Nome do ninja selecionado">
+        <img class="nome" src="Img/nomes/naruto.png" width="400" height="200" alt="Nome do ninja selecionado">
 
 
-    <p class="sun">SEJA UM NINJA!</p>
+        <p class="sun">SEJA UM NINJA!</p>
 
-    <p class="descricao">Esse site foi criado com o intuito de<br> aprender e se divertir com<br>
-        programação!<br><br>
-    </p>
+        <p class="descricao">Esse site foi criado com o intuito de<br> aprender e se divertir com<br>
+            programação!<br><br>
+        </p>
 
-    <p class="meucontato">Meu contato:<br>vinysl.dev@gmail.com</p>
+        <p class="meucontato">Meu contato:<br>vinysl.dev@gmail.com</p>
 
-    <div class="botoes">
+        <div class="botoes">
 
-        <button onclick="avatar('Img/nomes/naruto.png','Img/Naruto em Pose Ninja Dinâmica.png')">NARUTO</button>
+            <button onclick="avatar('Img/nomes/naruto.png','Img/Naruto em Pose Ninja Dinâmica.png')">NARUTO</button>
 
-        <button onclick="avatar('Img/nomes/sasuke.png','Img/Sasuke Uchiha em pose de ataque.png')">SASUKE</button>
+            <button onclick="avatar('Img/nomes/sasuke.png','Img/Sasuke Uchiha em pose de ataque.png')">SASUKE</button>
 
-        <button onclick="avatar('Img/nomes/kakashi.png','Img/Kakashi Hatake em Selo Ninja.png')">KAKASHI</button>
+            <button onclick="avatar('Img/nomes/kakashi.png','Img/Kakashi Hatake em Selo Ninja.png')">KAKASHI</button>
 
-        <button onclick="avatar('Img/nomes/sakura.png','Img/Sakura Haruno em Posição de Combate.png')">SAKURA</button>
+            <button
+                onclick="avatar('Img/nomes/sakura.png','Img/Sakura Haruno em Posição de Combate.png')">SAKURA</button>
 
-        <label class="voce">VOCE
-            <input type="file" accept="image/*" hidden onchange="lerfoto(this)">
-        </label>
+            <label class="voce">VOCE
+                <input type="file" accept="image/*" hidden onchange="lerfoto(this)">
+            </label>
 
+        </div>
+
+        <button class="botaomusica">🔊 Tocar Música</button>
+
+        <audio class="musica" loop>
+            <source src="musica.mp3" type="audio/mpeg">
+        </audio>
     </div>
-
-    <button class="botaomusica">🔊 Tocar Música</button>
-
-    <audio class="musica" loop>
-        <source src="musica.mp3" type="audio/mpeg">
-    </audio>
 
 </body>
 <script src="script.js">

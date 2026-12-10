@@ -36,6 +36,32 @@ function lerfoto(foto) {
 
 botao.addEventListener("click", botaomusica)
 
+const layout = document.querySelector(".layout");
+
+function ajustarLayout() {
+
+    const larguraTela = window.innerWidth;
+    const alturaTela = window.innerHeight;
+
+    const escala = Math.min(
+        larguraTela / 1360,
+        alturaTela / 768,
+        1
+    );
+
+    layout.style.transform = `scale(${escala})`;
+
+    layout.style.left =
+        `${(larguraTela - 1360 * escala) / 2}px`;
+
+    layout.style.top =
+        `${(alturaTela - 768 * escala) / 2}px`;
+}
+
+window.addEventListener("resize", ajustarLayout);
+
+ajustarLayout();
+
 /*
 
 -const: cria uma variável cujo valor não pode ser reatribuído.
